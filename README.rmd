@@ -1,0 +1,32 @@
+# Natembea Health Center Management System
+
+Natembea Health Center Management System: Complete MySQL database with 19 tables for patient records, appointments, medication inventory, emergency visits, and specialist schedules. Includes Python Tkinter GUI with 8 functional tabs for seamless healthcare operations management. Features appointment tracking, inventory alerts, emergency response logging, and admission/discharge workflows.
+
+A comprehensive database management system for healthcare operations, featuring patient records, appointments, medication inventory, emergency visits, and specialist scheduling.
+
+## Features
+- Patient appointment scheduling and tracking
+- Medication inventory management
+- Emergency visit recording
+- Specialist schedule management
+- Patient admission and discharge tracking
+- Staff emergency response tracking
+- Referral management
+
+## Database Structure
+19 tables implementing:
+- Patient management (Person, MedicalRecord)
+- Appointment handling (Appointment, Referral, Admission)
+- Inventory control (Inventory, Suppliers, Medication)
+- Staff management (NatembeaStaff, Specialists)
+- Emergency services (Emergency)
+
+## Technologies
+- MySQL Database
+- Python Tkinter GUI Interface
+- 8 functional tabs for complete healthcare management
+
+## Setup
+1. Run `Natembea.sql` to create and populate database
+2. Update database credentials in `app.py`
+3. Execute `python app.py` to launch GUI
