@@ -29,4 +29,13 @@ A comprehensive database management system for healthcare operations, featuring 
 ## Setup
 1. Run `Natembea.sql` to create and populate database
 2. Update database credentials in `app.py`
+
 3. Execute `python app.py` to launch GUI
+
+## Team Members
+Lovette Carthy Philips
+Elizabeth Avevor Afful
+Monicah Pirisi Lekupe
+La Grace Divine
+Precious Phiwayinkhosi Lukhele
+Eunice Sayubu
